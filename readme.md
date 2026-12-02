@@ -51,6 +51,7 @@ LINE App ──▶ Cloudflare Tunnel ──▶ Flask /callback ──▶ handle_
 - **LM Studio** 0.3.x — load the following models:
   1. `text-embedding-bge-small-zh-v1.5` (embedding)
   2. A chat model of your choice (update `CHAT_MODEL` in `config.py`)
+     - Recommended lightweight candidate: [Liquid AI LFM3-1.7B (GGUF)](https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF), preferably Q4_K_M on memory-constrained hardware. Supports Chinese and English. Use an inference runtime that supports LFM3, and set `CHAT_MODEL` in `.env` to the model ID exposed by the local server. Prenatal education response quality has not yet been validated for this model.
 - **Cloudflare Tunnel** (`cloudflared` CLI) — for public webhook exposure
 - A **LINE Messaging API** channel ([developer console](https://developers.line.biz/console/))
 
