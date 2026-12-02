@@ -51,6 +51,7 @@ LINE App ──▶ Cloudflare Tunnel ──▶ Flask /callback ──▶ handle_
 - **LM Studio** 0.3.x — 載入以下模型：
   1. `text-embedding-bge-small-zh-v1.5`（嵌入模型）
   2. 您選擇的對話模型（在 `config.py` 中更新 `CHAT_MODEL`）
+     - 推薦輕量候選模型：[Liquid AI LFM3-1.7B（GGUF）](https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF)，記憶體有限的裝置可優先選擇 Q4_K_M 量化版本。支援中文及英文。請使用支援 LFM3 的推論引擎，並將 `.env` 中的 `CHAT_MODEL` 設為本地伺服器提供的模型 ID。此模型尚未完成產前衛教回應品質驗證。
 - **Cloudflare Tunnel**（`cloudflared` CLI）— 用於公開 Webhook
 - **LINE Messaging API** 頻道（[開發者控制台](https://developers.line.biz/console/)）
 
